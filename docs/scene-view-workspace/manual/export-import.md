@@ -6,14 +6,16 @@ Both are in the [Workspace Settings window](./settings#workspace-settings-window
 
 | What | Where |
 | --- | --- |
-| Workspaces | Bottom of the **Workspaces** tab |
+| All Workspaces | Bottom of the **Workspaces** tab |
+| A single Workspace | Row menu (⋮) on the **Workspaces** tab |
 | Isolate auto-switch rules | Bottom of the **Rules** tab |
 
 ## Workspaces
 
-![The Export dropdown on the Workspaces tab](/scene-view-workspace/SceneViewOverlay3.png)
+![The Export All and Import buttons on the Workspaces tab](/scene-view-workspace/SceneViewOverlay3.png)
 
-- **Export** writes a single Workspace, or all Workspaces, to a JSON file.
+- **Export All...** writes all Workspaces to a JSON file.
+- **Export...** in a row's menu (⋮, or right-click the row) writes only that Workspace to a JSON file.
 - **Import...** loads a JSON file and restores the Workspaces as they were at export time. If a Workspace with the same name already exists, you can choose **Overwrite**, **Skip**, or **Rename**.
 
 ## Isolate Auto-Switch Rules

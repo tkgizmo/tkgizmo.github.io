@@ -27,7 +27,7 @@ A Workspace belongs to the Editor rather than to one Scene View.
 - **Editor-wide settings**, such as tools, snapping, and the Gizmos window, change in every Scene View.
 - **The selected Workspace is shared**, so the overlay in the other Scene Views shows a Workspace their view does not match.
 - **Selecting the Workspace that is already selected does nothing**, even from another Scene View. To apply it there, switch to a different Workspace first.
-- **Save New and Reset in the Workspace Settings window** use the Scene View you focused last.
+- **Apply, Save New, and Reset to Preset Defaults in the Workspace Settings window** use the Scene View you focused last.
 
 ## Isolate Auto-Switch
 

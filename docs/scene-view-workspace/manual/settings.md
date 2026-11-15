@@ -21,14 +21,23 @@ Lists every saved Workspace. The active Workspace is shown in bold.
 | Element | Role |
 | --- | --- |
 | Drag handle (≡) | Reorders the list. The overlay dropdown and the rule target dropdowns follow this order. |
-| Apply Camera Pose | Whether switching to the Workspace moves the camera. See [below](#apply-camera-pose). |
-| Preset / Reset | Shown for Workspaces named after a [built-in preset](./presets). **Reset** returns the Workspace to the preset defaults. |
-| Rename (pencil) | Renames the Workspace. Rules that target it and the active selection follow the new name. |
+| Apply | Switches the Scene View to the Workspace. Disabled on the active Workspace. |
+| Camera Pose | Whether switching to the Workspace moves the camera. See [Apply Camera Pose](#apply-camera-pose). |
+| Preset | Marks Workspaces named after a [built-in preset](./presets). |
+| Row menu (⋮) | Opens the menu described [below](#row-menu). Right-clicking the row opens the same menu. |
 | + | **Save New...** saves the current Scene View as a new Workspace. **Add Preset** re-creates a built-in preset you deleted. |
 | − | Deletes the selected Workspace. Deleting the active Workspace returns the Scene View to the **No Workspace** state. |
-| Export / Import | Exports or imports Workspaces as JSON. See [Export / Import](./export-import#workspaces). |
+| Export All / Import | Exports all Workspaces, or imports Workspaces, as JSON. See [Export / Import](./export-import#workspaces). |
 
-When several Scene Views are open, **Save New** and **Reset** in this window use the Scene View you focused last.
+When several Scene Views are open, **Apply**, **Save New**, and **Reset to Preset Defaults** in this window use the Scene View you focused last.
+
+### Row Menu
+
+| Item | Role |
+| --- | --- |
+| Rename... | Renames the Workspace. Rules that target it and the active selection follow the new name. |
+| Export... | Exports only this Workspace as JSON. See [Export / Import](./export-import#workspaces). |
+| Reset to Preset Defaults... | Shown only for Workspaces marked **Preset**. Returns the Workspace to the preset defaults. |
 
 ### Apply Camera Pose
 

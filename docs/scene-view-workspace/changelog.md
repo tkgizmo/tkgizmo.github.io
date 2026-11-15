@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.0
+
+- Added an Apply button to each workspace row in the Workspace Settings window
+- Moved Rename, Export and preset Reset into a per-row menu
+
 ## v1.2.0
 
 - Added a per-workspace "Apply Camera Pose" option to keep the current camera position when switching

@@ -18,7 +18,7 @@ You can freely modify, rename, or delete these presets.
 
 On the **Workspaces** tab of the [Workspace Settings window](./settings#workspaces-tab), a Workspace whose name matches a built-in preset is marked **Preset**.
 
-- **Reset** returns it to the preset defaults.
+- **Reset to Preset Defaults...** in the row's menu (⋮, or right-click the row) returns it to the preset defaults.
 - **+ → Add Preset** brings back a preset you deleted.
 
-![Preset markers and Reset buttons on the Workspaces tab](/scene-view-workspace/SettingsWindow6_Preset.png)
+![Preset markers and the row menu on the Workspaces tab](/scene-view-workspace/SettingsWindow6_Preset.png)
