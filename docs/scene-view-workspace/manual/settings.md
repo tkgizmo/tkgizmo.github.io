@@ -29,7 +29,7 @@ Lists every saved Workspace. The active Workspace is shown in bold.
 | − | Deletes the selected Workspace. Deleting the active Workspace returns the Scene View to the **No Workspace** state. |
 | Export All / Import | Exports all Workspaces, or imports Workspaces, as JSON. See [Export / Import](./export-import#workspaces). |
 
-When several Scene Views are open, **Apply**, **Save New**, and **Reset to Preset Defaults** in this window use the Scene View you focused last.
+When several Scene Views are open, every action in this window that reads or changes a Scene View uses the Scene View you focused last. This covers **Apply**, **Save New**, **Add Preset**, **Reset to Preset Defaults**, and deleting the active Workspace.
 
 ### Row Menu
 

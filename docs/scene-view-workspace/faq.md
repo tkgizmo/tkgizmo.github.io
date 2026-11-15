@@ -51,4 +51,4 @@ If a Workspace with the same name already exists, you can choose **Overwrite**, 
 
 ### Can I undo a Workspace switch with Ctrl + Z?
 
-No, Undo is not supported. To go back, select the Workspace you were using from the dropdown, or choose **No Workspace** to return to the setup you had before you first applied a Workspace.
+No, Undo is not supported. To go back, select the Workspace you were using from the dropdown, or choose **No Workspace** to return to the setup you had before you first applied a Workspace. The camera returns to where it was only if the Workspace you are leaving has [Apply Camera Pose](./manual/settings#apply-camera-pose) on.
