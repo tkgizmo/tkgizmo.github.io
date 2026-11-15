@@ -12,7 +12,7 @@ Both are in the [Workspace Settings window](./settings#workspace-settings-window
 
 ## Workspaces
 
-![The Export All and Import buttons on the Workspaces tab](/scene-view-workspace/SceneViewOverlay3.png)
+![Export All and Import at the bottom of the Workspaces tab, and Export in the row menu](/scene-view-workspace/SceneViewOverlay3.png)
 
 - **Export All...** writes all Workspaces to a JSON file.
 - **Export...** in a row's menu (⋮, or right-click the row) writes only that Workspace to a JSON file.

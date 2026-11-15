@@ -16,7 +16,7 @@ The window has three tabs:
 
 Lists every saved Workspace. The active Workspace is shown in bold.
 
-![The Workspaces tab of the Workspace Settings window](/scene-view-workspace/SceneViewOverlay3.png)
+![The Workspaces tab of the Workspace Settings window](/scene-view-workspace/SettingsWindow7.png)
 
 | Element | Role |
 | --- | --- |
